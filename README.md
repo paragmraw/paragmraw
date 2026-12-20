@@ -1,23 +1,26 @@
 <div align="center">
 
 <!-- Typing banner -->
-<a href="https://git.io/typing-svg">
+<a href="https://parag.tech">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=28&duration=3000&pause=1000&color=3FB950&center=true&vCenter=true&random=false&width=700&height=70&lines=%24+whoami;%3E+Parag+Mandal;%3E+AI+%26+Data+Engineer;%3E+Georgia+Tech+OMSCS+%7C+ML;%3E+building+RAG%2C+vision%2C+scale" />
-    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=28&duration=3000&pause=1000&color=238636&center=true&vCenter=true&random=false&width=700&height=70&lines=%24+whoami;%3E+Parag+Mandal;%3E+AI+%26+Data+Engineer;%3E+Georgia+Tech+OMSCS+%7C+ML;%3E+building+RAG%2C+vision%2C+scale" />
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=28&duration=3000&pause=1000&color=238636&center=true&vCenter=true&random=false&width=700&height=70&lines=%24+whoami;%3E+Parag+Mandal;%3E+AI+%26+Data+Engineer;%3E+Georgia+Tech+OMSCS+%7C+ML;%3E+building+RAG%2C+vision%2C+scale" alt="Typing SVG" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=3000&pause=1000&color=3FB950&center=true&vCenter=true&random=false&width=720&height=70&lines=%24+whoami;%3E+Parag+Mandal;%3E+Staff+Engineer%2C+Data+%26+AI+Platform;%3E+StoneX+%28Fortune+50%29+%7C+Bengaluru%2C+India;%3E+Georgia+Tech+OMSCS+%7C+AI;%3E+building+AI+platforms%2C+MCP%2C+agents" />
+    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=3000&pause=1000&color=238636&center=true&vCenter=true&random=false&width=720&height=70&lines=%24+whoami;%3E+Parag+Mandal;%3E+Staff+Engineer%2C+Data+%26+AI+Platform;%3E+StoneX+%28Fortune+50%29+%7C+Bengaluru%2C+India;%3E+Georgia+Tech+OMSCS+%7C+AI;%3E+building+AI+platforms%2C+MCP%2C+agents" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=3000&pause=1000&color=238636&center=true&vCenter=true&random=false&width=720&height=70&lines=%24+whoami;%3E+Parag+Mandal;%3E+Staff+Engineer%2C+Data+%26+AI+Platform;%3E+StoneX+%28Fortune+50%29+%7C+Bengaluru%2C+India;%3E+Georgia+Tech+OMSCS+%7C+AI;%3E+building+AI+platforms%2C+MCP%2C+agents" alt="Parag Mandal | Staff Engineer, Data & AI Platform" />
   </picture>
 </a>
 
-<!-- Animated badge row -->
+<!-- Badge row -->
 <p>
-  <img src="https://img.shields.io/badge/Focus-ML%20Systems-1f6feb?style=for-the-badge&logo=pytorch&logoColor=white" alt="Focus" />
+  <img src="https://img.shields.io/badge/Staff%20Engineer-Data%20%26%20AI%20Platform%20%40%20StoneX%20(Fortune%2050)-1f6feb?style=for-the-badge" alt="Role" />
   <br />
-  <img src="https://img.shields.io/badge/Georgia%20Tech-OMSCS%20(ML)-b8860b?style=for-the-badge&logo=googlescholar&logoColor=white" alt="OMSCS" />
-  <img src="https://img.shields.io/badge/Databricks-Pro%20Data%20Engineer-e34f26?style=for-the-badge&logo=databricks&logoColor=white" alt="Databricks" />
-  <img src="https://img.shields.io/badge/Azure-AI%20Engineer%20Associate-0078d4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Azure" />
+  <img src="https://img.shields.io/badge/Location-Bengaluru%2C%20India-238636?style=for-the-badge" alt="Location" />
+  <img src="https://img.shields.io/badge/Georgia%20Tech-OMSCS%20(AI)-b8860b?style=for-the-badge&logo=googlescholar&logoColor=white" alt="OMSCS (AI)" />
   <br />
-  <img src="https://komarev.com/ghpvc/?username=paragmraw&style=for-the-badge&label=Visitors&color=3FB950" alt="Visitor count" />
+  <img src="https://img.shields.io/badge/Databricks-Pro%20Data%20Engineer-e34f26?style=for-the-badge&logo=databricks&logoColor=white" alt="Databricks Pro Data Engineer" />
+  <img src="https://img.shields.io/badge/Databricks-GenAI%20Engineer%20Associate-ff3621?style=for-the-badge&logo=databricks&logoColor=white" alt="Databricks GenAI Engineer Associate" />
+  <br />
+  <img src="https://img.shields.io/badge/Databricks-Context%20Engineer%20Associate-ff6f43?style=for-the-badge&logo=databricks&logoColor=white" alt="Databricks Context Engineer Associate" />
+  <img src="https://img.shields.io/badge/Azure-AI%20Engineer%20Associate-0078d4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Azure AI Engineer Associate" />
 </p>
 
 </div>
@@ -32,13 +35,14 @@
 ┌──(parag@omscs)──[~]
 └─$ whoami
 
-> AI and data engineer focused on machine learning systems,
-  retrieval workflows, and scalable backend platforms.
+> Staff Engineer, Data & AI Platform @ StoneX (Fortune 50)
+  Bengaluru, India · focused on AI/ML systems, retrieval workflows,
+  and scalable data & agentic platforms.
 
 # fun facts
-# currently grinding through Georgia Tech OMSCS (ML track)
-# I make machines see (vision), read (RAG/NLP), and scale (Spark/Databricks)
-# Databricks Pro + Azure AI Engineer certified
+# currently grinding through Georgia Tech OMSCS (AI track)
+# I make machines see (vision), read (RAG/NLP), and scale (Spark/Databricks/Redpanda)
+# 4x certified: Databricks Pro + GenAI + Context Engineer, Azure AI Engineer
 # caffeine -> [tokens] -> [gradients] -> [ship]
 ```
 
@@ -56,7 +60,11 @@
   </tr>
   <tr>
     <td align="center">
-      <img src="https://skillicons.dev/icons?i=python,java,typescript,c&theme=light" alt="Programming langs" />
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python,rust,typescript,cpp&theme=dark" />
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=python,rust,typescript,cpp&theme=light" />
+        <img src="https://skillicons.dev/icons?i=python,rust,typescript,cpp&theme=light" alt="Programming languages" />
+      </picture>
     </td>
   </tr>
   <tr>
@@ -64,15 +72,39 @@
   </tr>
   <tr>
     <td align="center">
-      <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv&theme=light" alt="ML/AI" />
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=pytorch,opencv&theme=dark" />
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=pytorch,opencv&theme=light" />
+        <img src="https://skillicons.dev/icons?i=pytorch,opencv&theme=light" alt="ML & AI" />
+      </picture>
     </td>
   </tr>
   <tr>
-    <td align="center" width="100%"><b>Data Engineering</b></td>
+    <td align="center" width="100%"><b>Data & Streaming</b></td>
   </tr>
   <tr>
     <td align="center">
-      <img src="https://skillicons.dev/icons?i=docker,kafka,githubactions,terraform&theme=light" alt="Data eng" />
+      <img src="https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white" alt="Databricks" />
+      <img src="https://img.shields.io/badge/Apache%20Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white" alt="Apache Spark" />
+      <img src="https://img.shields.io/badge/Redpanda-E2401B?style=for-the-badge" alt="Redpanda" />
+      <br />
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postgres,redis&theme=dark" />
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=postgres,redis&theme=light" />
+        <img src="https://skillicons.dev/icons?i=postgres,redis&theme=light" alt="PostgreSQL & Redis" />
+      </picture>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="100%"><b>DevOps & Infra</b></td>
+  </tr>
+  <tr>
+    <td align="center">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=docker,githubactions,terraform,git,linux&theme=dark" />
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=docker,githubactions,terraform,git,linux&theme=light" />
+        <img src="https://skillicons.dev/icons?i=docker,githubactions,terraform,git,linux&theme=light" alt="DevOps & Infra" />
+      </picture>
     </td>
   </tr>
   <tr>
@@ -80,22 +112,14 @@
   </tr>
   <tr>
     <td align="center">
-      <img src="https://skillicons.dev/icons?i=fastapi,azure,aws,kubernetes,postgres,redis&theme=light" alt="Backend/Cloud" />
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=fastapi,azure,kubernetes&theme=dark" />
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=fastapi,azure,kubernetes&theme=light" />
+        <img src="https://skillicons.dev/icons?i=fastapi,azure,kubernetes&theme=light" alt="Backend & Cloud" />
+      </picture>
     </td>
   </tr>
 </table>
-
-</div>
-
-<div align="center">
-
-<!-- Marquee via inline SVG animation -->
-<details>
-  <summary>📊 <b>tech marquee</b> (click to expand)</summary>
-  <p>
-    <img src="https://skillicons.dev/icons?i=python,java,typescript,c,pytorch,tensorflow,sklearn,opencv,docker,kafka,githubactions,terraform,fastapi,azure,aws,kubernetes,postgres,redis,git,linux,vscode&theme=light&perline=20" alt="Tech stack marquee" width="800" />
-  </p>
-</details>
 
 </div>
 
@@ -106,28 +130,31 @@
 ### `$ ls featured/`
 
 <details open>
-  <summary><b>⚖️ nyaya — Indian Legal Research Platform</b></summary>
+  <summary><b>⚖️ nyaya: Indian Legal Research Platform (v2.2.0)</b></summary>
 
   <p>
-    A monorepo for Indian-law tooling: MCP server, Next.js frontend, and LangGraph chat assistant for Indian legal research (Constitution, IPC, CrPC, CPC, Evidence Act, BNS/BNSS/BSA 2023, commercial statutes, landmark Supreme Court judgments).
+    Database-free Indian legal research platform and MCP server covering <b>102.66M+ records</b> across the Constitution, IPC/CrPC/CPC/Evidence Act, BNS/BNSS/BSA 2023, commercial statutes, and Supreme Court judgments. Hybrid retrieval fuses <b>SQLite FTS5 + LanceDB + DuckDB + ONNX bge-small</b> with RRF, served via <b>Starlette + FastMCP</b> and a <b>Next.js 16</b> frontend.
   </p>
 
   <p>
-    <img src="https://img.shields.io/badge/MCP%20Server-24%20tools%2C%2011%20resources-1f6feb?style=flat-square" alt="MCP Server" />
-    <img src="https://img.shields.io/badge/Next.js%2016-App%20Router%2C%20static%20export-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
-    <img src="https://img.shields.io/badge/LangGraph-multi--agent%20chat-6E40C9?style=flat-square" alt="LangGraph" />
-    <img src="https://img.shields.io/badge/NVIDIA-Nemotron-76B900?style=flat-square&logo=nvidia&logoColor=white" alt="Nemotron" />
-    <img src="https://img.shields.io/badge/Python-FastAPI%20%2B%20uv-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+    <img src="https://img.shields.io/badge/MCP%20Server-15%20tools%2C%209%20resources%2C%204%20prompts-1f6feb?style=flat-square" alt="MCP Server" />
+    <img src="https://img.shields.io/badge/Records-102.66M%2B-3FB950?style=flat-square" alt="102.66M+ records" />
+    <img src="https://img.shields.io/badge/Search-SQLite%20FTS5%20%2B%20LanceDB%20%2B%20DuckDB%20%2B%20ONNX-6E40C9?style=flat-square" alt="Database-free hybrid retrieval" />
+    <img src="https://img.shields.io/badge/Stack-Starlette%20%2B%20FastMCP%20%2B%20Next.js%2016-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Starlette + FastMCP + Next.js 16" />
     <img src="https://img.shields.io/badge/Deploy-Railway%20Docker-0B0D17?style=flat-square&logo=railway&logoColor=white" alt="Railway" />
   </p>
 
   <p>
     <a href="https://github.com/paragmraw/nyaya">
-      <img src="https://img.shields.io/badge/%E2%96%B6_run--repo-238636?style=for-the-badge&logo=github&logoColor=white" alt="Open repo" />
+      <img src="https://img.shields.io/badge/%E2%96%B6_repo-238636?style=for-the-badge&logo=github&logoColor=white" alt="Open repo" />
     </a>
     <a href="https://nyaya.parag.tech">
       <img src="https://img.shields.io/badge/%E2%96%B6_live--demo-3FB950?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live demo" />
     </a>
+  </p>
+
+  <p>
+    <sub>Remote MCP (Streamable HTTP, POST): <code>https://nyaya.parag.tech/mcp</code></sub>
   </p>
 
 </details>
@@ -139,17 +166,6 @@
 <div align="center">
 
 ### `$ stats --live`
-
-<div align="center">
-
-<!-- Activity graph -->
-<p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=paragmraw&theme=github-compact&hide_border=true&bg_color=0D1117&color=3FB950&line=3FB950&point=C9D1D9&area=true&area_color=238636" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=paragmraw&theme=github-compact&hide_border=true&bg_color=FFFFFF&color=238636&line=238636&point=1F2328&area=true&area_color=2EA04366" />
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=paragmraw&theme=github-compact&hide_border=true&bg_color=FFFFFF&color=238636&line=238636&point=1F2328&area=true&area_color=2EA04366" width="90%" alt="Activity Graph" />
-  </picture>
-</p>
 
 <!-- Snake animation -->
 <h4>🐍 contribution snake</h4>
@@ -164,24 +180,22 @@
 
 </div>
 
-</div>
-
 ---
 
 <div align="center">
 
 ### `$ connect`
 
-<div align="center">
+<p>
   <a href="https://parag.tech"><img src="https://img.shields.io/badge/parag.tech-portfolio-3FB950?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/paragmraw/"><img src="https://img.shields.io/badge/LinkedIn-paragmraw-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://parag.tech/resume"><img src="https://img.shields.io/badge/Resume-parag.tech%2Fresume-1f6feb?style=for-the-badge" alt="Resume" /></a>
+  <a href="https://www.linkedin.com/in/paragmraw"><img src="https://img.shields.io/badge/LinkedIn-paragmraw-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://github.com/paragmraw"><img src="https://img.shields.io/badge/GitHub-paragmraw-6E40C9?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-</div>
+  <a href="mailto:paragm.raw@gmail.com"><img src="https://img.shields.io/badge/Email-paragm.raw%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
 
-<div align="center">
-
-<sub><i>⌨️ with 🤖 + ☕ by parag mandal · powered by tokens, gradients, and curiosity</i></sub>
-
-</div>
+<p>
+  <sub><i>⌨️ with 🤖 + ☕ by parag mandal · powered by tokens, gradients, and curiosity</i></sub>
+</p>
 
 </div>
