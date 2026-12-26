@@ -20,8 +20,11 @@
   <img src="https://img.shields.io/badge/Databricks-GenAI%20Engineer%20Associate-ff3621?style=for-the-badge&amp;logo=databricks&amp;logoColor=white" alt="Databricks GenAI Engineer Associate" />
   <br />
   <img src="https://img.shields.io/badge/Databricks-Context%20Engineer%20Associate-ff6f43?style=for-the-badge&amp;logo=databricks&amp;logoColor=white" alt="Databricks Context Engineer Associate" />
-  <img src="https://img.shields.io/badge/Azure-AI%20Engineer%20Associate-0078d4?style=for-the-badge&amp;logo=microsoftazure&amp;logoColor=white" alt="Azure AI Engineer Associate" />
+  <a href="https://learn.microsoft.com/api/credentials/share/en-us/paragmraw/78E8BD04822A56A5?sharingId=EC062AF878509735">
+    <img src="https://img.shields.io/badge/Azure-AI%20Apps%20%26%20Agents%20Developer%20Associate-0078d4?style=for-the-badge&amp;logo=microsoftazure&amp;logoColor=white" alt="Azure AI Apps &amp; Agents Developer Associate" />
+  </a>
   <br />
+  <img src="https://img.shields.io/badge/Azure-AI%20Engineer%20Associate-0078d4?style=for-the-badge&amp;logo=microsoftazure&amp;logoColor=white" alt="Azure AI Engineer Associate" />
   <a href="https://credentials.edx.org/credentials/50663e4f7e40425696b0a84bdb46d130/">
     <img src="https://img.shields.io/badge/HarvardX-Data%20Science%20%26%20ML-A51C30?style=for-the-badge&amp;logo=edx&amp;logoColor=white" alt="HarvardX Data Science &amp; ML" />
   </a>
@@ -46,7 +49,7 @@
 # fun facts
 # currently grinding through Georgia Tech OMSCS (AI track)
 # I build AI platforms, MCP gateways, agents & data scale (Databricks/Redpanda)
-# 5x certified: Databricks (Pro, GenAI, Context), Azure AI, HarvardX
+# 6x certified: Databricks (Pro, GenAI, Context), Azure AI (2x), HarvardX
 # honors: LEAP Hackathon Mysuru Winner (2026) · Best Student Project (DSU) · ICASSCT 2024
 # caffeine -> [tokens] -> [gradients] -> [ship]
 ```
