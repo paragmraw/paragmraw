@@ -3,15 +3,15 @@
 <!-- Typing banner -->
 <a href="https://parag.tech">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=600&amp;size=24&amp;duration=3000&amp;pause=1000&amp;color=3FB950&amp;center=true&amp;vCenter=true&amp;random=false&amp;width=720&amp;height=70&amp;lines=%24+whoami;%3E+Parag+Mandal;%3E+Staff+Engineer%2C+Data+%26+AI+Platform;%3E+StoneX+%28Fortune+50%29+%7C+Bengaluru%2C+India;%3E+Georgia+Tech+OMSCS+%7C+AI;%3E+building+AI+platforms%2C+MCP%2C+agents" />
-    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=600&amp;size=24&amp;duration=3000&amp;pause=1000&amp;color=238636&amp;center=true&amp;vCenter=true&amp;random=false&amp;width=720&amp;height=70&amp;lines=%24+whoami;%3E+Parag+Mandal;%3E+Staff+Engineer%2C+Data+%26+AI+Platform;%3E+StoneX+%28Fortune+50%29+%7C+Bengaluru%2C+India;%3E+Georgia+Tech+OMSCS+%7C+AI;%3E+building+AI+platforms%2C+MCP%2C+agents" />
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=600&amp;size=24&amp;duration=3000&amp;pause=1000&amp;color=238636&amp;center=true&amp;vCenter=true&amp;random=false&amp;width=720&amp;height=70&amp;lines=%24+whoami;%3E+Parag+Mandal;%3E+Staff+Engineer%2C+Data+%26+AI+Platform;%3E+StoneX+%28Fortune+50%29+%7C+Bengaluru%2C+India;%3E+Georgia+Tech+OMSCS+%7C+AI;%3E+building+AI+platforms%2C+MCP%2C+agents" alt="Parag Mandal | Staff Engineer, Data &amp; AI Platform" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=600&amp;size=24&amp;duration=3000&amp;pause=1000&amp;color=3FB950&amp;center=true&amp;vCenter=true&amp;random=false&amp;width=720&amp;height=70&amp;lines=%24+whoami;%3E+Parag+Mandal;%3E+Senior+Staff%2C+Data+%26+AI+Platform;%3E+StoneX+%28Fortune+50%29+%7C+Bengaluru%2C+India;%3E+Georgia+Tech+OMSCS+%7C+AI;%3E+building+AI+platforms%2C+MCP%2C+agents" />
+    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=600&amp;size=24&amp;duration=3000&amp;pause=1000&amp;color=238636&amp;center=true&amp;vCenter=true&amp;random=false&amp;width=720&amp;height=70&amp;lines=%24+whoami;%3E+Parag+Mandal;%3E+Senior+Staff%2C+Data+%26+AI+Platform;%3E+StoneX+%28Fortune+50%29+%7C+Bengaluru%2C+India;%3E+Georgia+Tech+OMSCS+%7C+AI;%3E+building+AI+platforms%2C+MCP%2C+agents" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=600&amp;size=24&amp;duration=3000&amp;pause=1000&amp;color=238636&amp;center=true&amp;vCenter=true&amp;random=false&amp;width=720&amp;height=70&amp;lines=%24+whoami;%3E+Parag+Mandal;%3E+Senior+Staff%2C+Data+%26+AI+Platform;%3E+StoneX+%28Fortune+50%29+%7C+Bengaluru%2C+India;%3E+Georgia+Tech+OMSCS+%7C+AI;%3E+building+AI+platforms%2C+MCP%2C+agents" alt="Parag Mandal | Senior Staff, Data &amp; AI Platform" />
   </picture>
 </a>
 
 <!-- Badge row -->
 <p>
-  <img src="https://img.shields.io/badge/Staff%20Engineer-Data%20%26%20AI%20Platform%20%40%20StoneX%20(Fortune%2050)-1f6feb?style=for-the-badge" alt="Role" />
+  <img src="https://img.shields.io/badge/Senior%20Staff-Data%20%26%20AI%20Platform%20%40%20StoneX%20(Fortune%2050)-1f6feb?style=for-the-badge" alt="Role" />
   <br />
   <img src="https://img.shields.io/badge/Location-Bengaluru%2C%20India-238636?style=for-the-badge" alt="Location" />
   <img src="https://img.shields.io/badge/Georgia%20Tech-OMSCS%20(AI)-b8860b?style=for-the-badge&amp;logo=googlescholar&amp;logoColor=white" alt="OMSCS (AI)" />
@@ -41,7 +41,7 @@
 ┌──(parag@omscs)──[~]
 └─$ whoami
 
-> Staff Engineer, Data & AI Platform @ StoneX (Fortune 50)
+> Senior Staff, Data & AI Platform @ StoneX (Fortune 50)
   Bengaluru, India · focused on AI/ML systems, retrieval workflows,
   and scalable data & agentic platforms.
 
